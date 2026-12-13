@@ -1,0 +1,8 @@
+DirectoryIndex index.php
+Options -Indexes
+<IfModule php_module>
+    php_flag display_errors Off
+</IfModule>
+<FilesMatch "\.(sql|md|json)$">
+    Require all denied
+</FilesMatch>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Lapor RT - Detail Laporan</title>
+    <link rel="icon" type="image/x-icon" href="xlogoweb.png">
+    <link rel="stylesheet" href="lap.css">
+</head>
+<body>
+    <table>
+        <tr>
+            <th class="brand">
+                <img src="xlogoweb.png" alt="Logo"> Lapor RT
+            </th>
+            <th class="menu">
+                <a href="lap-daftar-pengurus.html" class="menu-btn active">Daftar Laporan</a>
+                <a href="home-pengurus.html" class="menu-btn">Beranda</a>
+                <a href="profil-pengurus.html" class="menu-btn">Profil Saya</a>
+                <a href="tentang-pengurus.html" class="menu-btn">Tentang</a>
+            </th>
+            <th class="nav">
+                <a href="login-pengurus.html" class="btn-nav">Logout</a>
+            </th>
+        </tr>
+
+        <tr>
+            <td colspan="3">
+                <div class="wrap">
+                    <a href="lap-daftar-pengurus.html" class="back">Kembali ke daftar laporan</a>
+
+                    <div class="judul-detail">
+                        <small>Detail Laporan</small>
+                        <h1>Lampu jalan mati di Gang Melati</h1>
+                    </div>
+
+                    <div class="layout">
+
+                        <div class="kartu">
+                            <h3>Informasi laporan</h3>
+
+                            <div class="baris">
+                                <div>
+                                    <small>Pelapor</small>
+                                    <b>Dina Pratiwi</b>
+                                </div>
+                                <div>
+                                    <small>Tanggal kejadian</small>
+                                    <b>28 November 2026</b>
+                                </div>
+                            </div>
+
+                            <div class="kv">
+                                <small>Kategori</small>
+                                <b>Lampu jalan rusak</b>
+                            </div>
+
+                            <div class="kv">
+                                <small>Lokasi kejadian</small>
+                                <p>Gang Melati, depan No. 12, RT 03 / RW 02</p>
+                            </div>
+
+                            <div class="kv">
+                                <small>Keterangan</small>
+                                <p>Lampu jalan di depan rumah nomor 12 tidak menyala sejak 28 November. Jalan menjadi gelap pada malam hari.</p>
+                            </div>
+
+                            <div class="kv">
+                                <small>Gambar</small>
+                                <img class="foto" src="lampu-jalan.png" alt="Foto laporan">
+                            </div>
+                        </div>
+
+                        <form class="kartu status-card">
+                            <h3>Perbarui status</h3>
+                            <p class="pilih">Pilih tahap penanganan laporan.</p>
+
+                            <label class="opsi">
+                                <input type="radio" name="status" value="ditolak" required>
+                                Ditolak
+                            </label>
+                            <label class="opsi">
+                                <input type="radio" name="status" value="diproses">
+                                Sedang diproses
+                            </label>
+                            <label class="opsi">
+                                <input type="radio" name="status" value="selesai">
+                                Selesai
+                            </label>
+
+                            <button type="submit" class="btn-kirim">Simpan pembaruan</button>
+                        </form>
+
+                    </div>
+                </div>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

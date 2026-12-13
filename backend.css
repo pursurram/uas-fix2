@@ -1,0 +1,7 @@
+.notice { padding:12px; border:1px solid #93c5fd; border-radius:6px; background:#eff6ff; font-size:13px; }
+.notice.error { border-color:#fca5a5; background:#fef2f2; color:#991b1b; }
+.logout-form { margin:0; display:inline; }
+.logout-form button { border:0; cursor:pointer; font-family:inherit; }
+table.list .badge.ditolak { background:#fee2e2; color:#b91c1c; }
+html, body { overflow:auto; }
+.upload input { display:block; max-width:100%; font-size:11px; }

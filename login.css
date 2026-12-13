@@ -1,0 +1,199 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    color: #1e293b;
+}
+
+table {
+    width: 100%;
+    height: 100vh;
+    border-collapse: collapse;
+}
+
+p {
+    font-size: 12px;
+}
+
+.left  { width: 65%; background-color: aliceblue; }
+.right { width: 35%; background-color: #ffffff; }
+
+th {
+    height: 80px;
+    padding: 0 50px;
+    text-align: left;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+th img {
+    width: 40px;
+    vertical-align: middle;   
+    margin-right: 8px;
+}
+
+td {
+    padding: 0 50px;
+    vertical-align: middle;
+}
+
+/* KIRI */
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.main-text h1 {
+    font-size: 42px;
+    margin: 0 0 20px;
+}
+
+.main-text h2 {
+    font-size: 20px;
+    margin: 0 0 12px;
+}
+
+.main-text p {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0;
+}
+
+.main-img {
+    width: 340px;
+    max-width: 100%;
+}
+
+.card {
+    max-width: 340px;
+    margin: 0 auto;
+}
+
+.mini-logo {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.mini-logo img {
+    width: 30px;
+    vertical-align: middle;
+    margin-right: 6px;
+}
+
+.card h3 {
+    font-size: 24px;
+    margin: 0 0 6px;
+}
+
+.subtitle {
+    font-size: 13px;
+    color: #64748b;
+    margin: 0 0 20px;
+}
+
+.tabs {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.tab {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #e8f0fe;
+    color: #2563eb;
+    font-size: 13px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+}
+.tab:hover {
+    background: #c8cfda;
+    color: #2b59ba;
+    font-weight: 600;
+}
+
+.tab.active {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+.tab.active:hover {
+    background: #153d92;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 6px;
+    font-weight: 700;
+}
+
+input {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.pass-wrap {
+    position: relative;
+    margin-bottom: 16px;
+}
+
+.pass-wrap input {
+    margin-bottom: 0;
+    padding-right: 60px;
+}
+
+.toggle-pass {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    border: none;
+    background: none;
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom: 16px;
+}
+.btn-login:hover {
+    background: #1e40af;
+    font-weight: 600;
+}
+
+.register {
+    font-size: 12px;
+    color: #2563eb;
+    text-decoration: none;
+}
+.register:hover {
+    text-decoration: underline;
+    font-weight: 600;
+    cursor: pointer;
+}

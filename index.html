@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Lapor RT - Login Warga</title>
+    <link rel="icon" type="image/x-icon" href="xlogoweb.png">
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+    <table>
+        <tr>
+            <th class="left">
+                <img src="xlogoweb.png" alt="Logo"> Lapor RT
+            </th>
+            <th class="right"></th>
+        </tr>
+
+        <tr>
+            <td class="left">
+                <div class="main">
+                    <div class="main-text">
+                        <h1>Lapor RT</h1>
+                        <h2>Mudah, Cepat, dan Terpercaya</h2>
+                        <p>Sampaikan laporan, dan keluhan di lingkungan RT Anda.<br>
+                           Bersama kita wujudkan lingkungan yang lebih baik.</p>
+                    </div>
+                    <img class="main-img" src="xilustrasi.png" alt="Ilustrasi">
+                </div>
+            </td>
+
+            <td class="right">
+                <div class="card">
+                    <div class="mini-logo">
+                        <img src="xlogoweb.png" alt="Logo"> Lapor RT
+                    </div>
+
+                    <h3>Selamat Datang!</h3>
+                    <p class="subtitle">Pilih peran dan masuk untuk melanjutkan ke Lapor RT.</p>
+
+                    <div class="tabs">
+                    <a href="index.html" class="tab active">Warga</a>
+                    <a href="login-pengurus.html" class="tab">Pengurus RT</a>
+                    </div>
+
+                    <form>
+                        <label>Username atau Email</label>
+                        <input type="text" placeholder="Masukkan username atau email Anda" required>
+
+                        <label>Password</label>
+                        <div class="pass-wrap">
+                        <input type="password" id="password" placeholder="Masukkan password Anda" required>
+                        <button type="button" class="toggle-pass" id="togglePass">Show</button>
+                        </div>
+
+                        <button type="submit" class="btn-login">Masuk ke Akun</button>
+                    </form>
+
+                    <p>Belum memiliki akun? <a class="register" href="regist-warga.html">Daftar sekarang</a></p>
+                </div>
+            </td>
+        </tr>
+    </table>
+    <script>
+    var passInput = document.getElementById('password');
+    var toggleBtn = document.getElementById('togglePass');
+
+    toggleBtn.addEventListener('click', function () {
+        if (passInput.type === 'password') {
+            passInput.type = 'text';
+            toggleBtn.textContent = 'Hide';
+        } else {
+            passInput.type = 'password';
+            toggleBtn.textContent = 'Show';
+        }
+    });
+    </script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+table.page {
+    width: 100%;
+    min-height: 100vh;
+    border-collapse: collapse;
+}
+
+/* ---------- NAVBAR ---------- */
+th.brand,
+th.menu,
+th.nav {
+    height: 70px;
+    padding: 0 24px;
+    background: #ffffff;
+    vertical-align: middle;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+th.brand {
+    width: 25%;
+    text-align: left;
+    white-space: nowrap;
+}
+
+th.brand img {
+    width: 40px;
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+th.menu {
+    width: 50%;
+    text-align: center;
+    white-space: nowrap;
+}
+
+th.nav {
+    width: 25%;
+    text-align: right;
+}
+
+.menu-btn {
+    margin: 0 6px;
+    font-size: 13px;
+    font-weight: 400;
+    color: #1e293b;
+    text-decoration: none;
+}
+
+.menu-btn:hover,
+.menu-btn.active {
+    color: #2563eb;
+}
+
+.menu-btn.active:hover {
+    color: #1e40af;
+}
+
+.btn-nav {
+    display: inline-block;
+    width: 90px;
+    padding: 10px 0;
+    border-radius: 8px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 400;
+    text-align: center;
+    text-decoration: none;
+}
+
+.btn-nav:hover {
+    background: #1e40af;
+    font-weight: 600;
+}
+
+/* ---------- ISI ---------- */
+td {
+    padding: 30px 20px 50px;
+    vertical-align: top;
+}
+
+.wrap {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.wrap h1 {
+    margin: 0 0 4px;
+    font-size: 24px;
+}
+
+.sub {
+    margin: 0 0 20px;
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* ---------- KARTU ---------- */
+.kartu {
+    margin-bottom: 20px;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.kartu p {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #64748b;
+}
+
+.tag {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 9px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.kartu h2 {
+    margin: 0 0 10px;
+    font-size: 20px;
+}
+
+/* ---------- ALUR ---------- */
+.judul-alur {
+    margin: 28px 0 14px;
+    font-size: 15px;
+}
+
+.alur {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.langkah {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+.langkah .no {
+    display: block;
+    margin-bottom: 14px;
+    font-size: 15px;
+}
+
+.langkah h4 {
+    margin: 0 0 8px;
+    font-size: 13px;
+}
+
+/* ---------- UNTUK WARGA ---------- */
+.untuk h3 {
+    margin: 0 0 8px;
+    font-size: 15px;
+}
+
+.untuk p {
+    margin-bottom: 10px;
+}
+
+.link {
+    font-size: 10px;
+    font-weight: 700;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+a.link:hover {
+    text-decoration: underline;
+}
+
+/* ---------- CATATAN ---------- */
+.catatan {
+    padding: 14px 16px;
+    background: #eff6ff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 11px;
+    color: #1e293b;
+}
+
+/* ---------- LAYAR KECIL ---------- */
+@media (max-width: 700px) {
+    .alur {
+        flex-direction: column;
+    }
+}

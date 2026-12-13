@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Lapor RT - Buat Laporan</title>
+    <link rel="icon" type="image/x-icon" href="xlogoweb.png">
+    <link rel="stylesheet" href="lap.css">
+</head>
+<body>
+    <table>
+        <tr>
+            <th class="brand">
+                <img src="xlogoweb.png" alt="Logo"> Lapor RT
+            </th>
+            <th class="menu">
+                <a href="lap-saya-warga.html" class="menu-btn">Laporan Saya</a>
+                <a href="lap-buat-warga.html" class="menu-btn active">Buat Laporan</a>
+                <a href="home-warga.html" class="menu-btn">Beranda</a>
+                <a href="profil-warga.html" class="menu-btn">Profil Saya</a>
+                <a href="tentang-warga.html" class="menu-btn">Tentang</a>
+            </th>
+            <th class="nav">
+                <a href="index.html" class="btn-nav">Logout</a>
+            </th>
+        </tr>
+
+
+        <tr>
+            <td colspan="3">
+                <div class="wrap">
+                    <a href="lap-saya-warga.html" class="back">Kembali ke laporan saya</a>
+                    <h1>Buat laporan</h1>
+                    <p class="sub">Laporkan masalah yang Anda temukan di lingkungan RT.</p>
+
+                    <form class="form-card">
+                        <h3>Informasi kejadian</h3>
+
+                        <div class="form-grid">
+                            <div class="field">
+                                <label for="kategori">Kategori masalah <span style="color: #dc2626;">*</span></label>
+                                <select id="kategori" required>
+                                    <option value="" disabled selected>Pilih kategori masalah</option>
+                                    <option>Lampu jalan rusak</option>
+                                    <option>Parkir sembarangan</option>
+                                    <option>Sampah menumpuk</option>
+                                    <option>Jalan rusak</option>
+                                    <option>Saluran air tersumbat</option>
+                                    <option>Lainnya</option>
+                                </select>
+                            </div>
+
+                            <div class="field">
+                                <label for="tanggal">Tanggal kejadian <span style="color: #dc2626;">*</span></label>
+                                <input type="date" id="tanggal" required>
+                                <small class="hint">Pilih tanggal saat masalah terjadi.</small>
+                            </div>
+
+                            <div class="field">
+                                <label for="judul">Judul laporan <span style="color: #dc2626;">*</span></label>
+                                <textarea id="judul" rows="2" placeholder="Tulis judul laporan" required></textarea>
+                            </div>
+
+                            <div class="field">
+                                <label for="lokasi">Lokasi kejadian <span style="color: #dc2626;">*</span></label>
+                                <textarea id="lokasi" rows="2" placeholder="Tulis lokasi kejadian" required></textarea>
+                            </div>
+
+                            <div class="field">
+                                <label for="keterangan">Keterangan masalah <span style="color: #dc2626;">*</span></label>
+                                <textarea id="keterangan" class="tall" placeholder="Jelaskan masalah yang Anda temukan" required></textarea>
+                            </div>
+
+                            <div class="field">
+                                <label>Foto pendukung <span class="opsional">Opsional</span></label>
+                                <label class="upload" for="foto">
+                                    <b>Tambah foto</b>
+                                    <span>Pilih file JPG atau PNG, maksimal 5 MB per foto.</span>
+                                    <small>Maksimal 3 foto</small>
+                                    <input type="file" id="foto" accept=".jpg,.jpeg,.png" multiple>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-bottom">
+                            <label class="cek">
+                                <input type="checkbox" required>
+                                Saya sudah memeriksa tanggal, lokasi, dan isi laporan.
+                            </label>
+                            <button type="submit" class="btn-kirim">Kirim laporan</button>
+                        </div>
+                    </form>
+                </div>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
